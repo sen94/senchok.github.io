@@ -1,2 +1,2 @@
 # senchok.github.io
-Personal resume site
+Personal resume website for Senthil Chokkalingam. Built to stay current, stay honest, and stay ambitious.
