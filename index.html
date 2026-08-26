@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="AI-Augmented Quality Engineering Advisor with 10+ years in UI, API, performance, and accessibility testing. Specializing in Playwright, Cypress, and AI-augmented QE — Cursor AI agent skills, ACCELQ, Zerostep AI. Experience across Cigna, Evernorth, Dojo, and IBM." />
+<meta name="author" content="Senthil Chokkalingam" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Senthil Chokkalingam — Automation Engineering Advisor" />
+<meta property="og:description" content="AI-Augmented Quality Engineering Advisor with 10+ years in UI, API, performance, and accessibility testing, specializing in Playwright, Cypress, and AI-augmented QE practices." />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Senthil Chokkalingam — Automation Engineering Advisor" />
+<meta name="twitter:description" content="AI-Augmented Quality Engineering Advisor with 10+ years in UI, API, performance, and accessibility testing, specializing in Playwright, Cypress, and AI-augmented QE practices." />
+<title>Senthil Chokkalingam — Automation Engineering Advisor</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f59e0b'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Segoe UI, Arial, sans-serif' font-size='28' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ESC%3C/text%3E%3C/svg%3E" />
+<style>
+  :root{
+    --primary: #7c3aed;
+    --primary-2: #ec4899;
+    --primary-3: #f59e0b;
+    --ink: #0f172a;
+    --mid: #475569;
+    --light: #94a3b8;
+    --page-bg: #fafaf9;
+    --card-bg: #ffffff;
+    --border: #eceef1;
+    --shadow: 0 8px 24px -10px rgba(15,23,42,0.12);
+  }
+
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+
+  body{
+    margin:0;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    background: var(--page-bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+
+  /* ---------- TOP NAV ---------- */
+  .topnav{
+    position: sticky;
+    top:0;
+    z-index: 200;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 14px 40px;
+  }
+  .topnav .brand{
+    font-weight:800;
+    font-size:15px;
+    letter-spacing:0.3px;
+    background: linear-gradient(120deg, var(--primary), var(--primary-2));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .topnav .nav-links{
+    list-style:none;
+    display:flex;
+    gap: 22px;
+    margin:0; padding:0;
+  }
+  .topnav .nav-links a{
+    color: var(--mid);
+    text-decoration:none;
+    font-size: 13px;
+    font-weight:600;
+  }
+  .topnav .nav-links a:hover{ color: var(--primary); }
+  .topnav .print-btn{
+    background: linear-gradient(120deg, var(--primary), var(--primary-2));
+    color:#fff;
+    border:none;
+    padding: 9px 18px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight:700;
+    cursor:pointer;
+    box-shadow: 0 8px 18px -6px rgba(124,58,237,0.55);
+  }
+  .topnav .print-btn:hover{ filter:brightness(1.07); }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background: linear-gradient(120deg, #1e1b4b, #4c1d95 45%, #831843);
+    color:#fff;
+    padding: 64px 40px 90px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background: radial-gradient(circle at 85% 20%, rgba(236,72,153,0.35), transparent 55%),
+                radial-gradient(circle at 10% 90%, rgba(245,158,11,0.25), transparent 45%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    max-width: 1100px;
+    margin: 0 auto;
+    display:flex;
+    align-items:center;
+    gap: 32px;
+    position:relative;
+  }
+  .hero-avatar{
+    width:104px; height:104px;
+    border-radius: 26px;
+    background: linear-gradient(135deg, var(--primary-3), var(--primary-2));
+    display:flex; align-items:center; justify-content:center;
+    font-size:38px; font-weight:800;
+    flex:0 0 auto;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.35);
+  }
+  .hero h1{
+    margin:0 0 6px;
+    font-size: 32px;
+    letter-spacing: 0.2px;
+  }
+  .hero .role{
+    font-size: 14.5px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing: 1.4px;
+    color: #fbcfe8;
+    margin-bottom: 16px;
+  }
+  .hero-contacts{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    gap: 18px;
+    padding:0; margin:0;
+  }
+  .hero-contacts li{
+    display:flex; align-items:center; gap:7px;
+    font-size: 13px;
+    color: #e9d5ff;
+  }
+  .hero-contacts a{ color:#e9d5ff; text-decoration:none; }
+  .hero-contacts a:hover{ color:#fff; text-decoration:underline; }
+
+  /* ---------- CONTAINER ---------- */
+  .wrap{
+    max-width: 1100px;
+    margin: -48px auto 0;
+    padding: 0 40px 70px;
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns: 1fr 320px;
+    gap: 28px;
+  }
+
+  .card{
+    background: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    padding: 28px 30px;
+    margin-bottom: 24px;
+  }
+
+  .section-title{
+    display:flex;
+    align-items:center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight:800;
+    color: var(--ink);
+    margin: 0 0 18px;
+  }
+  .section-title .dot{
+    width:10px; height:10px;
+    border-radius:50%;
+    background: linear-gradient(120deg, var(--primary), var(--primary-2));
+    flex:0 0 auto;
+  }
+
+  .summary-text{ font-size: 15px; color: var(--mid); margin:0; }
+
+  /* expertise chips */
+  .chip-grid{ display:flex; flex-wrap:wrap; gap:9px; }
+  .chip{
+    background: #faf5ff;
+    border: 1px solid #ede9fe;
+    color: #6d28d9;
+    padding: 7px 13px;
+    border-radius: 8px;
+    font-size: 12.5px;
+    font-weight:600;
+  }
+
+  /* experience as stacked cards */
+  .job-card{
+    border-left: 3px solid transparent;
+    border-image: linear-gradient(180deg, var(--primary), var(--primary-2)) 1;
+    padding: 4px 0 4px 20px;
+    margin-bottom: 26px;
+  }
+  .job-card:last-child{ margin-bottom:0; }
+  .job-top{
+    display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px;
+  }
+  .job-title{ font-size:16px; font-weight:800; color: var(--ink); }
+  .job-dates{
+    font-size:12px; font-weight:700; color:#9d174d;
+    background:#fdf2f8; padding:3px 10px; border-radius:999px; white-space:nowrap;
+  }
+  .job-sub{ font-size:13.5px; color: var(--mid); margin: 3px 0 4px; }
+  .job-sub a{ color: var(--primary); text-decoration: underline dotted; }
+  .job-org{ font-size:13.5px; font-weight:800; color: var(--ink); margin: 3px 0 2px; }
+  .job-org a{ color: var(--ink); text-decoration: underline dotted; }
+  .company-logo{
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    vertical-align: -3px;
+    margin-right: 5px;
+    background: #fff;
+    border: 1px solid var(--border);
+    object-fit: contain;
+    padding: 1px;
+  }
+  .job-desc{ font-size:12.5px; color: var(--light); margin-bottom:8px; }
+  .job-card ul{ margin: 6px 0 0; padding-left:18px; color: var(--mid); font-size:13.5px; }
+  .job-card ul li{ margin-bottom:5px; }
+  .onsite-tag{
+    display:inline-block; margin-top:8px; font-size:11px; font-weight:700;
+    color:#b45309; background:#fffbeb; padding:2px 9px; border-radius:999px;
+  }
+
+  /* accomplishments */
+  .accomplish-list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px; }
+  .accomplish-list li{ display:flex; gap:12px; align-items:flex-start; font-size:14px; color: var(--mid); }
+  .accomplish-list .medal{
+    flex:0 0 auto; width:28px; height:28px; border-radius:8px;
+    background: linear-gradient(135deg,#fde68a,#f59e0b);
+    display:flex; align-items:center; justify-content:center; font-size:14px;
+  }
+
+  /* education */
+  .edu-row{
+    display:flex; justify-content:space-between; align-items:center;
+    padding: 12px 0; border-bottom: 1px dashed var(--border);
+    font-size: 13.5px;
+  }
+  .edu-row:last-child{ border-bottom:none; }
+  .edu-row .degree{ font-weight:700; color: var(--ink); }
+  .edu-row .inst{ color: var(--light); font-size:12px; }
+  .edu-row .grade{ color:#059669; font-weight:700; }
+
+  /* ---------- SIDE RAIL ---------- */
+  .side-card{
+    background: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    padding: 24px 22px;
+    margin-bottom: 20px;
+  }
+  .side-title{
+    font-size:12px; text-transform:uppercase; letter-spacing:1.2px;
+    color: var(--primary); font-weight:800; margin: 0 0 14px;
+  }
+  .skill-cat{ margin-bottom: 14px; }
+  .skill-cat .label{ font-size:11.5px; color: var(--light); font-weight:700; margin-bottom:6px; }
+  .pill-group{ display:flex; flex-wrap:wrap; gap:6px; }
+  .pill{
+    background: #f8fafc; border:1px solid var(--border); color: var(--mid);
+    padding: 4px 9px; border-radius: 999px; font-size: 11px;
+  }
+
+  .skill-cat.ai-highlight{
+    background: linear-gradient(135deg, #faf5ff, #fdf2f8);
+    border: 1px solid #ede9fe;
+    border-radius: 12px;
+    padding: 12px 12px 10px;
+  }
+  .skill-cat.ai-highlight .label{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    color: var(--primary);
+    font-size: 11.5px;
+  }
+  .skill-cat.ai-highlight .label .badge{
+    font-size: 9px;
+    font-weight:800;
+    letter-spacing: 0.5px;
+    color:#fff;
+    background: linear-gradient(120deg, var(--primary), var(--primary-2));
+    padding: 1px 7px;
+    border-radius: 999px;
+  }
+  .skill-cat.ai-highlight .pill{
+    background: #ffffff;
+    border-color: #ede9fe;
+    color: #6d28d9;
+    font-weight:600;
+  }
+
+  .cert-item{
+    display:flex; justify-content:space-between; align-items:flex-start; gap:8px;
+    padding: 10px 0; border-bottom: 1px solid var(--border); font-size:12.5px;
+  }
+  .cert-item:last-child{ border-bottom:none; padding-bottom:0; }
+  .cert-item .cert-name{ color: var(--ink); font-weight:700; }
+  .cert-item .cert-issuer{ color: var(--light); font-size:11px; display:block; margin-top:2px; }
+  .cert-item a.cert-link{
+    flex:0 0 auto;
+    color: var(--primary);
+    text-decoration:none;
+    font-size:11px;
+    font-weight:700;
+    border: 1px solid #ede9fe;
+    background:#faf5ff;
+    padding: 3px 9px;
+    border-radius: 999px;
+    white-space:nowrap;
+  }
+  .cert-item a.cert-link:hover{ background: var(--primary); color:#fff; border-color: var(--primary); }
+  .cert-item a.cert-link--disabled{
+    color: var(--light);
+    background: #f8fafc;
+    border-color: var(--border);
+    cursor: not-allowed;
+  }
+  .cert-item a.cert-link--disabled:hover{
+    color: var(--light);
+    background: #f8fafc;
+    border-color: var(--border);
+  }
+
+  footer{
+    text-align:center;
+    padding: 10px 20px 50px;
+    color: var(--light);
+    font-size: 12px;
+  }
+
+  @media (max-width: 900px){
+    .wrap{ grid-template-columns: 1fr; margin-top:-30px; }
+    .hero{ padding: 52px 22px 70px; }
+    .hero-inner{ flex-direction:column; text-align:center; }
+    .hero-contacts{ justify-content:center; }
+    .wrap{ padding: 0 18px 60px; }
+    .topnav{ padding: 12px 18px; }
+    .topnav .nav-links{ display:none; }
+  }
+
+  @media print{
+    .topnav{ display:none; }
+    .hero{ padding-top: 30px; }
+    .wrap{ margin-top: -30px; grid-template-columns: 1fr 300px; }
+    .card, .side-card{ box-shadow:none; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <span class="brand">Senthil Chokkalingam</span>
+  <ul class="nav-links">
+    <li><a href="#summary">Summary</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#accomplishments">Accomplishments</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+  </ul>
+  <button class="print-btn" onclick="window.print()">⬇ Download / Print PDF</button>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-avatar">SC</div>
+    <div>
+      <h1>Senthil Chokkalingam</h1>
+      <div class="role">Automation Engineering Advisor</div>
+      <ul class="hero-contacts">
+        <li>📍 Chennai, Tamil Nadu, India</li>
+        <li>📞 +91-770-852-5851</li>
+        <li>✉️ <a href="mailto:senthil.chokkalingam@outlook.com">senthil.chokkalingam@outlook.com</a></li>
+        <li>🔗 <a href="https://www.linkedin.com/in/senthilchoks" target="_blank" rel="noopener">linkedin.com/in/senthilchoks</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <!-- ========== MAIN COLUMN ========== -->
+  <main>
+
+    <section class="card" id="summary">
+      <div class="section-title"><span class="dot"></span> Professional Summary</div>
+      <p class="summary-text">
+        AI-Augmented Quality Engineering Advisor with 10+ years specializing in UI, API, performance, and
+        accessibility testing across financial services and healthcare domains. Led technical test management,
+        building scalable automation frameworks and mentoring teams. Actively drives AI-augmented QE and
+        agentic AI testing practices — building custom Cursor AI agent skills, leveraging AI coding agents
+        and AI-assisted test automation for test authoring and maintenance,
+        and evaluating AI-driven automation platforms (ACCELQ, Zerostep AI) to cut cycle time and improve defect
+        detection. Expert in modern testing tools and CI/CD integration, delivering solutions that improve
+        quality and accelerate releases.
+      </p>
+    </section>
+
+    <section class="card" id="expertise">
+      <div class="section-title"><span class="dot"></span> Areas of Expertise</div>
+      <div class="chip-grid">
+        <span class="chip">Software Testing Life Cycle</span>
+        <span class="chip">UI & API Automation Frameworks (Node JS)</span>
+        <span class="chip">Page Object Model</span>
+        <span class="chip">Scrum & Agile Methodologies</span>
+        <span class="chip">CI/CD Integration with GCP</span>
+        <span class="chip">Performance / Load Test Automation</span>
+        <span class="chip">SIT & Regression Testing</span>
+        <span class="chip">Test Management</span>
+        <span class="chip">L1 & L2 Technical Panel Handling</span>
+        <span class="chip">Team Leadership</span>
+        <span class="chip">GitHub Repository Management</span>
+        <span class="chip">AI-Augmented Automation Testing</span>
+        <span class="chip">AI-Based Automation Development</span>
+        <span class="chip">AI Agent-Driven Test Automation</span>
+        <span class="chip">Cursor AI Skill & Workflow Authoring</span>
+        <span class="chip">AI Test Tool Evaluation (ACCELQ, Zerostep AI)</span>
+        <span class="chip">E2E Manual Testing</span>
+      </div>
+    </section>
+
+    <section class="card" id="experience">
+      <div class="section-title"><span class="dot"></span> Professional Experience</div>
+
+      <div class="job-card">
+        <div class="job-top">
+          <div class="job-title">Automation Engineering Advisor</div>
+          <div class="job-dates">Dec 2024 – Present</div>
+        </div>
+        <div class="job-org">Organization: <img class="company-logo" src="https://www.google.com/s2/favicons?domain=www.evernorth.com&sz=64" alt="" /><a href="https://www.evernorth.com" target="_blank" rel="noopener">Evernorth</a> (<img class="company-logo" src="https://www.google.com/s2/favicons?domain=thecignagroup.com&sz=64" alt="" /><a href="https://www.thecignagroup.com/" target="_blank" rel="noopener">The Cigna Group</a>) &middot; Hyderabad, India</div>
+        <div class="job-desc">
+          The Cigna Group is a global health services company headquartered in Bloomfield, Connecticut,
+          focused on improving health and vitality. It operates through two divisions: Cigna Healthcare
+          (medical, dental, disability, life, and accident insurance) and Evernorth Health Services
+          (pharmacy benefit management and health services).
+        </div>
+        <ul>
+          <li>As a QE manager, handled 5 scrum teams in the PBC platform, owning Registration, Auth0 Login, and User & Token Management for 9 Cigna tenants including CHCP, CFE, EPP, CLS, ENAC, myCigna, Evicore, MdLive, and Accredo.</li>
+          <li>Successfully delivered defect-free products to end users with the help of a robust automation framework using Playwright and Cypress, supporting multi-tenant testing.</li>
+        </ul>
+      </div>
+
+      <div class="job-card">
+        <div class="job-top">
+          <div class="job-title">Module Lead</div>
+          <div class="job-dates">Mar 2022 – Nov 2024</div>
+        </div>
+        <div class="job-org">Organization: <img class="company-logo" src="https://www.google.com/s2/favicons?domain=valuelabs.com&sz=64" alt="" /><a href="https://www.valuelabs.com" target="_blank" rel="noopener">Valuelabs</a> &middot; Hyderabad, India</div>
+        <div class="job-sub">Client: <img class="company-logo" src="https://www.google.com/s2/favicons?domain=dojo.tech&sz=64" alt="" /><a href="https://dojo.tech" target="_blank" rel="noopener">Dojo (a Paymentsense brand)</a></div>
+        <div class="job-desc">
+          Financial technology company providing card payment solutions for small and medium-sized businesses
+          in the UK and Ireland.
+        </div>
+        <ul>
+          <li>Led a team of 5 members, providing technical solutions and QA process guidelines; built the UI & API automation framework from scratch for Dojo's sales portal using the Node.js platform, added E2E tests, and integrated with the pipeline for Slack updates. Also built an API framework for the SmartVista team to handle transactions.</li>
+          <li>Wrote performance test scripts using K6 for payments transactions and analyzed metrics via K6 Cloud.</li>
+        </ul>
+        <span class="onsite-tag">📍 Onsite assignment: Paddington, London, UK &nbsp;|&nbsp; May 2023 – Jul 2023</span>
+      </div>
+
+      <div class="job-card">
+        <div class="job-top">
+          <div class="job-title">Senior SDET</div>
+          <div class="job-dates">Mar 2021 – Mar 2022</div>
+        </div>
+        <div class="job-org">Organization: <img class="company-logo" src="https://www.google.com/s2/favicons?domain=ibm.com&sz=64" alt="" /><a href="https://www.ibm.com" target="_blank" rel="noopener">IBM</a> &middot; Bangalore, India</div>
+        <div class="job-sub">Client: <img class="company-logo" src="https://www.google.com/s2/favicons?domain=ibm.com&sz=64" alt="" /><a href="https://www.ibm.com/case-studies/cio-office-turbonomic" target="_blank" rel="noopener">IBM CIO</a></div>
+        <div class="job-desc">
+          The Chief Information Officer (CIO) Organization leads IBM's internal IT strategy and is responsible
+          for delivering, securing, modernizing, and supporting the IT solutions that IBMers use every day.
+        </div>
+        <ul>
+          <li>Developed test scripts for IBM in-house products including Webinars, EventHub, and the IBM App Development platform.</li>
+          <li>Developed an automated solution for OTP validation and video-based test reports using ffmpeg in JavaScript.</li>
+        </ul>
+      </div>
+
+      <div class="job-card">
+        <div class="job-top">
+          <div class="job-title">Associate</div>
+          <div class="job-dates">Feb 2017 – Mar 2021</div>
+        </div>
+        <div class="job-org">Organization: <img class="company-logo" src="https://www.google.com/s2/favicons?domain=cognizant.com&sz=64" alt="" /><a href="https://www.cognizant.com" target="_blank" rel="noopener">Cognizant</a> &middot; Chennai, India</div>
+        <div class="job-sub">Client: <img class="company-logo" src="https://www.google.com/s2/favicons?domain=thecignagroup.com&sz=64" alt="" /><a href="https://www.thecignagroup.com/" target="_blank" rel="noopener">The Cigna Group</a></div>
+        <div class="job-desc">
+          An American worldwide health services organization providing medical, dental, disability, life, and
+          accident insurance and related products and services.
+        </div>
+        <ul>
+          <li>Developed and maintained in-sprint tests for all business E2E flows, executed regression suites, and closely worked with developers on defect triage; performed SIT testing, sanity testing, and cross-browser testing for all monthly releases.</li>
+          <li>Created an API Health Monitor utility for checking API health before running E2E UI tests.</li>
+        </ul>
+      </div>
+
+      <div class="job-card">
+        <div class="job-top">
+          <div class="job-title">QA Engineer</div>
+          <div class="job-dates">Jun 2016 – Jan 2017</div>
+        </div>
+        <div class="job-org">Organization: <img class="company-logo" src="https://www.google.com/s2/favicons?domain=india.worksap.co.jp&sz=64" alt="" /><a href="https://india.worksap.co.jp/" target="_blank" rel="noopener">Works Applications (India)</a> &middot; Chennai, India</div>
+        <div class="job-sub">Client: <img class="company-logo" src="https://www.google.com/s2/favicons?domain=worksap.sg&sz=64" alt="" /><a href="https://www.worksap.sg/" target="_blank" rel="noopener">WorksApp</a></div>
+        <div class="job-desc">
+          Works Applications Co., Ltd. is an ERP system manufacturer in Japan, headquartered in Tokyo, with
+          business in development, sales, and support of package systems.
+        </div>
+        <ul>
+          <li>Performed product-level testing and analyzed back-end functionalities for the ERP product named HUE.</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <section class="card" id="accomplishments">
+      <div class="section-title"><span class="dot"></span> Accomplishments</div>
+      <ul class="accomplish-list">
+        <li><span class="medal">🏆</span> Received Star Performer award at Valuelabs in May 2022 and Nov 2023.</li>
+        <li><span class="medal">🌟</span> Received Client Appreciation from Dojo for UI Automation and Performance Testing modules.</li>
+        <li><span class="medal">🎯</span> Participated in the L1 and L2 interview panels for organization-level automation testing recruitments.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="education">
+      <div class="section-title"><span class="dot"></span> Education</div>
+      <div class="edu-row">
+        <div><div class="degree">B.E. (ECE)</div><div class="inst">Anna University &middot; Aug 2012 – Apr 2016</div></div>
+        <div class="grade">1st Class (Distinction) — 87%</div>
+      </div>
+      <div class="edu-row">
+        <div><div class="degree">H.S.C.</div><div class="inst">Amala Annai School &middot; Jun 2011 – Mar 2012</div></div>
+        <div class="grade">Grade A — 90%</div>
+      </div>
+      <div class="edu-row">
+        <div><div class="degree">S.S.L.C.</div><div class="inst">Amala Annai School &middot; Jun 2009 – Mar 2010</div></div>
+        <div class="grade">Grade A — 88%</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== SIDE RAIL ========== -->
+  <aside>
+    <div class="side-card">
+      <div class="side-title">Technical Proficiency</div>
+
+      <div class="skill-cat ai-highlight">
+        <div class="label">✨ AI Tools & Skills <span class="badge">Focus Area</span></div>
+        <div class="pill-group">
+          <span class="pill">Cursor AI</span><span class="pill">Cursor Agent Skills</span>
+          <span class="pill">AI Coding Agents</span><span class="pill">MCP (Model Context Protocol)</span>
+          <span class="pill">ACCELQ</span><span class="pill">Zerostep AI</span>
+          <span class="pill">Prompt Engineering</span><span class="pill">AI-Driven Test Automation</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Automation Tools</div>
+        <div class="pill-group">
+          <span class="pill">Playwright</span><span class="pill">Cypress</span><span class="pill">WebdriverIO</span>
+          <span class="pill">Protractor</span><span class="pill">Cucumber</span><span class="pill">TestNG</span>
+          <span class="pill">Mocha</span><span class="pill">Chai</span><span class="pill">Jasmine</span>
+          <span class="pill">Selenium</span><span class="pill">Zerostep AI</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Languages</div>
+        <div class="pill-group">
+          <span class="pill">JavaScript</span><span class="pill">TypeScript</span><span class="pill">Go (basics)</span><span class="pill">Core Java</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">API Tools</div>
+        <div class="pill-group">
+          <span class="pill">Superagent</span><span class="pill">Postman</span><span class="pill">SoapUI</span><span class="pill">Swagger</span><span class="pill">Bruno</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Load Testing</div>
+        <div class="pill-group">
+          <span class="pill">JMeter</span><span class="pill">K6</span><span class="pill">K6 Cloud</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">CI/CD</div>
+        <div class="pill-group">
+          <span class="pill">GCP</span><span class="pill">Jenkins</span><span class="pill">GitLab CI</span>
+          <span class="pill">GitHub Actions</span><span class="pill">New Relic</span><span class="pill">Azure Playwright</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">IDEs</div>
+        <div class="pill-group">
+          <span class="pill">VS Code</span><span class="pill">Eclipse</span><span class="pill">IntelliJ</span><span class="pill">Cursor AI</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Cloud</div>
+        <div class="pill-group">
+          <span class="pill">GCP Console</span><span class="pill">Storage Bucket</span><span class="pill">IBM Cloud</span><span class="pill">Cypress Cloud</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Agile & Build Tools</div>
+        <div class="pill-group">
+          <span class="pill">Jira</span><span class="pill">Rally</span><span class="pill">NPM</span><span class="pill">Yarn</span><span class="pill">Maven</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Monitoring & Statistics</div>
+        <div class="pill-group">
+          <span class="pill">Grafana</span><span class="pill">logDNA</span><span class="pill">Splunk</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Database</div>
+        <div class="pill-group">
+          <span class="pill">DynamoDB</span><span class="pill">MongoDB</span><span class="pill">S3</span><span class="pill">IBM QMF</span><span class="pill">Oracle SQL Developer</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Repositories & OS</div>
+        <div class="pill-group">
+          <span class="pill">GitHub</span><span class="pill">GitLab</span><span class="pill">Bitbucket</span>
+          <span class="pill">Windows</span><span class="pill">macOS</span><span class="pill">Linux</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Domain</div>
+        <div class="pill-group">
+          <span class="pill">Payments</span><span class="pill">Finance</span><span class="pill">Healthcare</span><span class="pill">Insurance</span><span class="pill">Sales</span>
+        </div>
+      </div>
+
+      <div class="skill-cat">
+        <div class="label">Utility Tools</div>
+        <div class="pill-group">
+          <span class="pill">Notion</span><span class="pill">BrowserStack</span><span class="pill">Report Portal</span>
+          <span class="pill">Zephyr</span><span class="pill">Elastic Search</span><span class="pill">ffmpeg</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-card" id="certifications">
+      <div class="side-title">Certifications</div>
+
+      <div class="cert-item">
+        <div><span class="cert-name">IBM Automation Compass</span><span class="cert-issuer">Issuer: IBM</span></div>
+        <a class="cert-link" data-cert="ibm-automation-compass" href="#" target="_blank" rel="noopener">View ↗</a>
+      </div>
+      <div class="cert-item">
+        <div><span class="cert-name">IBM Automation Practitioner</span><span class="cert-issuer">Issuer: IBM</span></div>
+        <a class="cert-link" data-cert="ibm-automation-practitioner" href="#" target="_blank" rel="noopener">View ↗</a>
+      </div>
+      <div class="cert-item">
+        <div><span class="cert-name">IBM Agile Explorer</span><span class="cert-issuer">Issuer: IBM</span></div>
+        <a class="cert-link" data-cert="ibm-agile-explorer" href="#" target="_blank" rel="noopener">View ↗</a>
+      </div>
+      <div class="cert-item">
+        <div><span class="cert-name">K6 – Performance Test Automation</span><span class="cert-issuer">Issuer: Udemy</span></div>
+        <a class="cert-link" data-cert="k6-performance-test-automation" href="#" target="_blank" rel="noopener">View ↗</a>
+      </div>
+      <div class="cert-item">
+        <div><span class="cert-name">Playwright using JavaScript</span><span class="cert-issuer">Issuer: TAU</span></div>
+        <a class="cert-link" data-cert="playwright-using-javascript" href="#" target="_blank" rel="noopener">View ↗</a>
+      </div>
+      <div class="cert-item">
+        <div><span class="cert-name">Client Appreciation from Dojo</span><span class="cert-issuer">Issuer: Valuelabs</span></div>
+        <a class="cert-link" data-cert="client-appreciation-dojo" href="#" target="_blank" rel="noopener">View ↗</a>
+      </div>
+      <div class="cert-item">
+        <div><span class="cert-name">Playwright Automation Trainer</span><span class="cert-issuer">Issuer: Valuelabs</span></div>
+        <a class="cert-link" data-cert="playwright-automation-trainer" href="#" target="_blank" rel="noopener">View ↗</a>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  &copy; <span id="year"></span> Senthil Chokkalingam &middot; Generated resume webpage
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Drop the real certificate/credential URLs in here — the key must match
+  // the data-cert attribute on each "View" link in the Certifications panel.
+  const CERT_LINKS = {
+    'ibm-automation-compass': 'https://www.credly.com/badges/ca34ccf9-26f8-426d-8f41-7e24671a8cec/public_url',
+    'ibm-automation-practitioner': 'https://www.credly.com/badges/e1615a70-7037-4c98-9189-df5e5d42ba28/public_url',
+    'ibm-agile-explorer': 'https://www.credly.com/badges/592ac74c-739e-4ac6-8045-abc67e4699ae/public_url',
+    'k6-performance-test-automation': 'https://www.udemy.com/certificate/UC-f5d2fe1f-ae25-4c8e-8193-96a8e1d9218e/',
+    'playwright-using-javascript': 'https://testautomationu.applitools.com/certificate/?id=425f3ebf',
+    'client-appreciation-dojo': 'https://drive.google.com/file/d/17ZwikleIX-SDttJINm-Izxx0BrS2Qup6/view?usp=sharing',
+    'playwright-automation-trainer': 'https://drive.google.com/file/d/1yjI40JN3QYDYGXKBzBRrEDl5eXFwnKy4/view?usp=sharing'
+  };
+
+  document.querySelectorAll('.cert-link').forEach(function (link) {
+    const url = CERT_LINKS[link.dataset.cert];
+    if (url) {
+      link.href = url;
+    } else {
+      link.href = '#';
+      link.classList.add('cert-link--disabled');
+      link.title = 'Certificate link not added yet';
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+      });
+    }
+  });
+</script>
+
+</body>
+</html>
